@@ -213,7 +213,7 @@ bool SolnOfLengthN(const BarCode& target, long n)
 
 	AUG_ASSERT(prog.IsComplete(), "Incomplete program");
 
-	BarCode completedBarcode = BarCode::FromProgram(prog, target.mColors.size());
+	BarCode completedBarcode = BarCode::FromProgram(prog, (int)target.mColors.size());
 	return target.MatchesComplete(completedBarcode);
 }
 
