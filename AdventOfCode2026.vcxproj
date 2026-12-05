@@ -144,13 +144,36 @@
     <ClCompile Include="AdventOfCode2026.cpp" />
     <ClCompile Include="Day1.cpp" />
     <ClCompile Include="Day2.cpp" />
+    <ClCompile Include="Day3.cpp" />
+    <ClCompile Include="Day4.cpp" />
+    <ClCompile Include="Day5.cpp" />
+    <ClCompile Include="Day6.cpp" />
+    <ClCompile Include="Day7.cpp" />
+    <ClCompile Include="Day8.cpp" />
+    <ClCompile Include="Day9.cpp" />
+    <ClCompile Include="Day10.cpp" />
+    <ClCompile Include="Day11.cpp" />
+    <ClCompile Include="Day12.cpp" />
+    <ClCompile Include="Grid.cpp" />
     <ClCompile Include="TestData.cpp" />
     <ClCompile Include="UtilityFuncs.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day1.h" />
     <ClInclude Include="Day2.h" />
+    <ClInclude Include="Day3.h" />
+    <ClInclude Include="Day4.h" />
+    <ClInclude Include="Day5.h" />
+    <ClInclude Include="Day6.h" />
+    <ClInclude Include="Day7.h" />
+    <ClInclude Include="Day8.h" />
+    <ClInclude Include="Day9.h" />
+    <ClInclude Include="Day10.h" />
+    <ClInclude Include="Day11.h" />
+    <ClInclude Include="Day12.h" />
+    <ClInclude Include="Grid.h" />
     <ClInclude Include="pch.h" />
+    <ClInclude Include="Point.h" />
     <ClInclude Include="Solver.h" />
     <ClInclude Include="TestData.h" />
     <ClInclude Include="UtilityFuncs.h" />

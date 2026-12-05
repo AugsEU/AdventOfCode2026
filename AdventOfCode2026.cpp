@@ -10,12 +10,22 @@
 
 #include "Day1.h"
 #include "Day2.h"
+#include "Day3.h"
+#include "Day4.h"
+#include "Day5.h"
+#include "Day6.h"
+#include "Day7.h"
+#include "Day8.h"
+#include "Day9.h"
+#include "Day10.h"
+#include "Day11.h"
+#include "Day12.h"
 
 
 // Constants
 const char* INPUTS_PATH = R"(C:\Users\Augus\Documents\Programming\AdventOfCode2026\Inputs)";
-const int CURR_DAYS[] = { 2 };
-const int CURR_PARTS[] = { 2 };
+const int CURR_DAYS[] = { 3 };
+const int CURR_PARTS[] = { 1, 2 };
 
 const int SKIP_TEST = false;
 
@@ -110,6 +120,26 @@ std::unique_ptr<Solver> CreateSolver(int day)
 		return std::make_unique<Day1Solver>();
 	case 2:
 		return std::make_unique<Day2Solver>();
+	case 3:
+		return std::make_unique<Day3Solver>();
+	case 4:
+		return std::make_unique<Day4Solver>();
+	case 5:
+		return std::make_unique<Day5Solver>();
+	case 6:
+		return std::make_unique<Day6Solver>();
+	case 7:
+		return std::make_unique<Day7Solver>();
+	case 8:
+		return std::make_unique<Day8Solver>();
+	case 9:
+		return std::make_unique<Day9Solver>();
+	case 10:
+		return std::make_unique<Day10Solver>();
+	case 11:
+		return std::make_unique<Day11Solver>();
+	case 12:
+		return std::make_unique<Day12Solver>();
 	default:
 		break;
 	}

@@ -13,23 +13,17 @@
       <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
-    <Filter Include="Source Files\Day1">
-      <UniqueIdentifier>{5576abe1-f8d4-4b19-b05d-55d3f2cbf429}</UniqueIdentifier>
-    </Filter>
-    <Filter Include="Header Files\Day1">
-      <UniqueIdentifier>{2768dace-50fa-4ae8-af5e-2eb404f53e00}</UniqueIdentifier>
-    </Filter>
     <Filter Include="Header Files\Lib">
       <UniqueIdentifier>{60132aa6-4d7b-4443-b5ea-cda4abf3d5af}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files\Lib">
       <UniqueIdentifier>{ee3be3fd-b07c-4300-80a6-6728f62933d5}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files\Day2">
-      <UniqueIdentifier>{883c159b-1743-4fb3-a59a-b128e95cbbcc}</UniqueIdentifier>
+    <Filter Include="Header Files\Soln">
+      <UniqueIdentifier>{1df44173-7884-44f2-a1df-4bfd95e621fc}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\Day2">
-      <UniqueIdentifier>{2a7a0f6b-e24e-45e9-bc8c-8f17af161156}</UniqueIdentifier>
+    <Filter Include="Source Files\Soln">
+      <UniqueIdentifier>{722b77dd-d567-442f-b19d-8ba4fa5171c7}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
@@ -39,14 +33,47 @@
     <ClCompile Include="TestData.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Day1.cpp">
-      <Filter>Source Files\Day1</Filter>
-    </ClCompile>
     <ClCompile Include="UtilityFuncs.cpp">
       <Filter>Source Files\Lib</Filter>
     </ClCompile>
+    <ClCompile Include="Day4.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day5.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day6.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day7.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day8.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day9.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day10.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day11.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day12.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day3.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
     <ClCompile Include="Day2.cpp">
-      <Filter>Source Files\Day2</Filter>
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Day1.cpp">
+      <Filter>Source Files\Soln</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid.cpp">
+      <Filter>Source Files\Lib</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -59,14 +86,50 @@
     <ClInclude Include="TestData.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Day1.h">
-      <Filter>Header Files\Day1</Filter>
-    </ClInclude>
     <ClInclude Include="UtilityFuncs.h">
       <Filter>Header Files\Lib</Filter>
     </ClInclude>
+    <ClInclude Include="Day4.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day5.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day6.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day7.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day8.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day9.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day10.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day11.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day12.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day3.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
     <ClInclude Include="Day2.h">
-      <Filter>Header Files\Day2</Filter>
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Day1.h">
+      <Filter>Header Files\Soln</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid.h">
+      <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="Point.h">
+      <Filter>Header Files\Lib</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
