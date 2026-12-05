@@ -143,11 +143,13 @@
   <ItemGroup>
     <ClCompile Include="AdventOfCode2026.cpp" />
     <ClCompile Include="Day1.cpp" />
+    <ClCompile Include="Day2.cpp" />
     <ClCompile Include="TestData.cpp" />
     <ClCompile Include="UtilityFuncs.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Day1.h" />
+    <ClInclude Include="Day2.h" />
     <ClInclude Include="pch.h" />
     <ClInclude Include="Solver.h" />
     <ClInclude Include="TestData.h" />

@@ -9,11 +9,13 @@
 #include <utility>
 
 #include "Day1.h"
+#include "Day2.h"
+
 
 // Constants
 const char* INPUTS_PATH = R"(C:\Users\Augus\Documents\Programming\AdventOfCode2026\Inputs)";
-const int CURR_DAYS[] = { 1 };
-const int CURR_PARTS[] = { 1, 2 };
+const int CURR_DAYS[] = { 2 };
+const int CURR_PARTS[] = { 2 };
 
 const int SKIP_TEST = false;
 
@@ -106,6 +108,8 @@ std::unique_ptr<Solver> CreateSolver(int day)
 	{
 	case 1:
 		return std::make_unique<Day1Solver>();
+	case 2:
+		return std::make_unique<Day2Solver>();
 	default:
 		break;
 	}

@@ -28,8 +28,10 @@ TestData(R"(57
 76)",
 "186276", "193050" ),
 // Day 2
-TestData(R"()",
-"", ""),
+//TestData(R"(obbvb)",
+//"16", ""),
+TestData(R"(roygbvroygbvroygbv)",
+"", "103"),
 // Day 3
 TestData(R"()",
 "", ""),

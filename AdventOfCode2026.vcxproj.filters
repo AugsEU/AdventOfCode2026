@@ -25,6 +25,12 @@
     <Filter Include="Source Files\Lib">
       <UniqueIdentifier>{ee3be3fd-b07c-4300-80a6-6728f62933d5}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Header Files\Day2">
+      <UniqueIdentifier>{883c159b-1743-4fb3-a59a-b128e95cbbcc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Day2">
+      <UniqueIdentifier>{2a7a0f6b-e24e-45e9-bc8c-8f17af161156}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="AdventOfCode2026.cpp">
@@ -38,6 +44,9 @@
     </ClCompile>
     <ClCompile Include="UtilityFuncs.cpp">
       <Filter>Source Files\Lib</Filter>
+    </ClCompile>
+    <ClCompile Include="Day2.cpp">
+      <Filter>Source Files\Day2</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -55,6 +64,9 @@
     </ClInclude>
     <ClInclude Include="UtilityFuncs.h">
       <Filter>Header Files\Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="Day2.h">
+      <Filter>Header Files\Day2</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
