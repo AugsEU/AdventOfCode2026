@@ -24,7 +24,7 @@
 
 // Constants
 const char* INPUTS_PATH = R"(C:\Users\Augus\Documents\Programming\AdventOfCode2026\Inputs)";
-const int CURR_DAYS[] = { 3 };
+const int CURR_DAYS[] = { 4 };
 const int CURR_PARTS[] = { 1, 2 };
 
 const int SKIP_TEST = false;

@@ -40,8 +40,13 @@ TestData(R"(#..#..#
 #..#..#)",
 "5", "6"),
 // Day 4
-TestData(R"()",
-"1", ""),
+TestData(R"(rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???)",
+"16", "29"),
 // Day 5
 TestData(R"()",
 "", ""),
